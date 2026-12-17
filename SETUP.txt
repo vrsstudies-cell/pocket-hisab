@@ -1,0 +1,20 @@
+POCKET HISAB: SETUP
+
+TAREEKA 1: APK (GitHub se)
+1. github.com par free account banao.
+2. New repository banao (naam: pocket-hisab).
+3. "uploading an existing file" par is folder ki SAARI files upload karo
+   (www folder, .github folder, package.json, capacitor.config.json).
+   .github folder dikhta nahi to computer par "hidden files dikhao" on karo.
+4. Upar "Actions" tab kholo, "Build APK" chunke "Run workflow" dabao.
+5. 4-6 minute baad green tick aayega. Us run par kholo, neeche Artifacts mein
+   "Pocket-Hisab-APK" download karo (zip hai), kholo to app-debug.apk milegi.
+6. APK phone mein bhejo, kholo, "Unknown sources se install" allow karo.
+
+TAREEKA 2: Home Screen (bina APK)
+1. Sirf www folder ko GitHub Pages ya Netlify Drop par daal do.
+2. Phone ke Chrome mein link kholo, menu > "Add to Home screen".
+3. Ek baar khulne ke baad offline chalegi.
+
+DHYAN: data phone mein hi rehta hai. Phone badalne se pehle
+More > "Backup lo" karke text kahin save kar lo.
